@@ -1,4 +1,4 @@
-## [To‐Do List](https://github.com/sunbang123/capstone_project/wiki/To%E2%80%90Do-List) 📝
+<h1> [To‐Do List](https://github.com/sunbang123/capstone_project/wiki/To%E2%80%90Do-List) 📝 </h1>
 
 ### Prototype 🕹️
 
