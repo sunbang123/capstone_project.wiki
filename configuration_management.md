@@ -1,3 +1,5 @@
+# LFS를 활용한 형상관리
+
 ```
 Get-ChildItem -Recurse | Sort-Object Length -Descending | Select-Object FullName, Length -First 10
 ```
@@ -35,6 +37,8 @@ Get-ChildItem -Recurse | Sort-Object Length -Descending | Select-Object FullName
 
 * * *
 
+# 트래킹 확인법
+
 <img width="632" alt="2" src="https://github.com/user-attachments/assets/587c7378-23ee-4375-a868-33a9b3f96a49" />
 
 > lsf install 하면 로컬 폴더 안의 .git에 깃훅이 생김. 트래킹 하면 .gitattribute가 생성됨.
@@ -45,7 +49,7 @@ Get-ChildItem -Recurse | Sort-Object Length -Descending | Select-Object FullName
 
 * * *
 
-# 또 다른 확인법
+# Push 확인법
 
 LFS로 파일이 실제로 업로드되었는지 확인하려면 git push 후 GitHub 웹페이지에서 확인할 수 있다.
 
