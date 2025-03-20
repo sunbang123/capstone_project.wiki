@@ -31,3 +31,14 @@ Get-ChildItem -Recurse | Sort-Object Length -Descending | Select-Object FullName
 - 53156352 바이트 (약 50.7MB): burst-llvm-18-arm64.dll
 
 > 총합은 약 444.41MB
+
+
+* * *
+
+<img width="632" alt="2" src="https://github.com/user-attachments/assets/587c7378-23ee-4375-a868-33a9b3f96a49" />
+
+> lsf install 하면 로컬 폴더 안의 .git에 깃훅이 생김. 트래킹 하면 .gitattribute가 생성됨.
+
+<img width="854" alt="image" src="https://github.com/user-attachments/assets/a2a21092-1a89-4a43-9c80-276b9ad941f0" />
+
+> 파일 add 하고 commit한 뒤 git lfs status에 내가 지정한 파일이 들어가있는것을 볼 수 있다.
