@@ -42,3 +42,20 @@ Get-ChildItem -Recurse | Sort-Object Length -Descending | Select-Object FullName
 <img width="854" alt="image" src="https://github.com/user-attachments/assets/a2a21092-1a89-4a43-9c80-276b9ad941f0" />
 
 > 파일 add 하고 commit한 뒤 git lfs status에 내가 지정한 파일이 들어가있는것을 볼 수 있다.
+
+* * *
+
+# 또 다른 확인법
+
+LFS로 파일이 실제로 업로드되었는지 확인하려면 git push 후 GitHub 또는 다른 원격 저장소에서 확인할 수 있습니다:
+
+GitHub에 접속한 뒤, 저장소의 "Files" 섹션에서 해당 파일의 크기가 Pointer 형태로 보이면 LFS로 관리되고 있다는 의미입니다.
+
+> 예시:
+
+```
+text
+version https://git-lfs.github.com/spec/v1
+oid sha256:<해시 값>
+size <파일 크기>
+```
