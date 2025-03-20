@@ -56,3 +56,23 @@ LFS로 파일이 실제로 업로드되었는지 확인하려면 git push 후 Gi
 <img width="698" alt="image" src="https://github.com/user-attachments/assets/c0d580eb-a00e-471d-83ee-5ad743134338" />
 
 > 다음과 같이 내가 업로드한 폴더 옆에 Stored with Git LFS라고 뜨면 성공이다! 🥳
+
+* * *
+
+# Git Sizer를 통한 형상관리
+
+<img width="854" alt="image" src="https://github.com/user-attachments/assets/2a0939a3-f6a0-47e4-b664-1ea16e0118fb" />
+
+> 가장 큰 블롭 크기: 68.5 MiB로 표시되며, 이는 높은 수준의 우려를 나타낸다. lfs를 제외한 졸업프로젝트 저장소 내의 가장 큰 파일의 크기
+
+> 가장 큰 체크아웃:
+
+> 최대 경로 깊이: 12 (낮은 수준의 우려).
+
+> 최대 경로 길이: 210 바이트 (중간 수준의 우려).
+
+> 총 파일 크기: 1.33 GiB로 낮은 수준의 우려입니다.
+
+- [1] 은 참조 객체를 말함 (아마 lfs를 뜻하는듯함.)
+
+- [2] 는 Git 트리 객체를 말함. 저장소의 전체적인 파일 및 디렉토리 구조를 형상화한것처럼 보임.
