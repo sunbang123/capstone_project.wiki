@@ -10,12 +10,22 @@
 
 * * *
 
+## [Home](/kimhaneu1/capstone_project/wiki/Home)
+
 ### Schedule 📆
 
-- [2025‐03‐07](/sunbang123/capstone_project/wiki/2025‐03‐07)
-- [2025‐03‐12](/sunbang123/capstone_project/wiki/2025‐03‐12)
-- [2025‐03‐19](/sunbang123/capstone_project/wiki/2025‐03‐19)
-- [2025‐04-02](/sunbang123/capstone_project/wiki/2025‐04‐02)
-- [2025‐04-07](/sunbang123/capstone_project/wiki/2025‐04‐07)
-- [2025‐04-16](/sunbang123/capstone_project/wiki/2025‐04‐16)
-- [2025‐04-23](/sunbang123/capstone_project/wiki/2025‐04‐23)
+- [3월1주차](/kimhaneu1/capstone_project/wiki/3월1주차)
+- [3월2주차](/kimhaneu1/capstone_project/wiki/3월2주차)
+- [3월3주차](/kimhaneu1/capstone_project/wiki/3월3주차)
+- [3월4주차](/kimhaneu1/capstone_project/wiki/3월4주차)
+- [4월1주차](/kimhaneu1/capstone_project/wiki/4월1주차)
+- [4월2주차](/kimhaneu1/capstone_project/wiki/4월2주차)
+- [4월3주차](/kimhaneu1/capstone_project/wiki/4월3주차)
+- [4월4주차](/kimhaneu1/capstone_project/wiki/4월4주차)
+- [4월5주차](/kimhaneu1/capstone_project/wiki/4월5주차)
+- [5월1주차](/kimhaneu1/capstone_project/wiki/5월1주차)
+- [5월2주차](/kimhaneu1/capstone_project/wiki/5월2주차)
+- [5월3주차](/kimhaneu1/capstone_project/wiki/5월3주차)
+- [5월4주차](/kimhaneu1/capstone_project/wiki/5월4주차)
+
+##### [Rulebook](https://github.com/kimhaneu1/capstone_project/wiki/Rulebook) 🎮
