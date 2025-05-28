@@ -71,59 +71,60 @@
 #### [4월1주차](/kimhaneu1/capstone_project/wiki/4월1주차)
 
 - 하늘: 게임 로직(클라, 서버) 제작
-- 선영: 오류 해결
+- 선영: 이미지 UI 제작
 
-#### 4월2주차
+#### [4월2주차](/kimhaneu1/capstone_project/wiki/4월2주차)
 
 - 하늘: 게임 로직(클라, 서버) 제작
-- 선영: 오류 해결
+- 선영: 이미지 UI 제작
 
-#### 4월 3주차
+#### [4월 3주차](/kimhaneu1/capstone_project/wiki/4월3주차)
 
-- 하늘: UI 기능 구현(내 정보, 랭킹)
-- 선영: UI 기능 구현(컬렉션) + 애니메이션(오목알 이펙트)
+- 하늘: 게임 로직 구현(재대결)
+- 선영: 머티리얼 제작
 
-#### 4월4주차
+#### [4월 4주차](/kimhaneu1/capstone_project/wiki/4월4주차)
 
-- 하늘: UI 기능 구현(내 정보, 랭킹)
-- 선영: UI 기능 구현(컬렉션) + 애니메이션(오목알 이펙트)
+- 하늘: 중간발표
+- 선영: 중간발표
 
-#### 4월5주차
+#### [4월 5주차](/kimhaneu1/capstone_project/wiki/4월5주차)
 
-- 하늘: 포톤 메치메이킹 테스트, 뒤끝 데이터 베이스 테스트
-- 선영: 오류 로그 문서화하기
+- 하늘: UI 첨삭
+- 선영: UI Shader Graph 적용
 
 </details>
 
 <details>
 <summary>5월</summary>
 
-#### 5월1주차
+#### [5월 1주차](/kimhaneu1/capstone_project/wiki/5월1주차)
 
-- 하늘: 오류 해결(스크립트, 서버)
-- 선영: 게임 플레이(QA)
+- 하늘: UI 첨삭
+- 선영: 추가 UI Shader Graph, 이미지 제작
 
-#### 5월2주차
+#### [5월 2주차](/kimhaneu1/capstone_project/wiki/5월2주차)
 
-- 하늘: 배포 테스트
-- 선영: UI 퀄리티 업그레이드
+- 하늘: 구글 플레이 콘솔 연동 테스트
+- 선영: 추가 UI Shader Graph 제작
 
-#### 5월3주차
+#### [5월 3주차](/kimhaneu1/capstone_project/wiki/5월3주차)
 
-- 하늘: 광고 및 인앱결제
-- 선영: 광고 인앱결제 테스트 피드백
+- 하늘: UI 기획안 제작
+- 선영: UI 기획안 제작
 
-#### 5월4주차
+#### [5월 4주차](/kimhaneu1/capstone_project/wiki/5월4주차)
 
-- 하늘: 배포
-- 선영: 유저 피드백 모으기
+##### Play 엑스포 참석
+- 하늘: 인벤토리 슬롯 제작, 구글플레이 내부테스트
+- 선영: UI 기획안 수정
 
 </details>
 
 <details>
-<summary>6월(미정)</summary>
+<summary>6월</summary>
 
-#### 6월1주차
+#### [6월 1주차](/kimhaneu1/capstone_project/wiki/6월1주차)
 
 
 #### 6월2주차
