@@ -127,9 +127,9 @@
 #### [6월 1주차](/kimhaneu1/capstone_project/wiki/6월1주차)
 
 
-#### 6월2주차
+#### [6월 2주차](/kimhaneu1/capstone_project/wiki/6월2주차)
 
 
-#### 6월3주차
+#### [6월 3주차](/kimhaneu1/capstone_project/wiki/6월3주차)
 
 </details>
