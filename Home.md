@@ -35,7 +35,7 @@
 - platform: **Unity**
 - Language: **C#**
 - Dedicated Server: Photon
-- Database: 뒤끝
+- Database: GPGS(구글 플레이 게임 서비스)
 
 
 ## Project Term
