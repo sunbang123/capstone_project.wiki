@@ -10,7 +10,7 @@
 
 * * *
 
-## [Home](/kimhaneu1/capstone_project/wiki/Home)
+## [Home](/sunbang123/capstone_project/wiki/Home)
 
 ### Schedule 📆
 
