@@ -1,8 +1,8 @@
 > 파이어베이스로 회원가입 로직구현
 
-<img width="715" alt="image" src="https://github.com/user-attachments/assets/05559c7b-328c-446f-a552-16d12a7b1aed" />
+<img width="715" alt="image" src="https://github.com/user-attachments/assets/d01a3e24-364f-42ca-831c-f83b9cefa154" />
 
-<img width="563" alt="image" src="https://github.com/user-attachments/assets/4f1c2f25-fa0f-4b9d-a5b6-9f39bd2b5b3c" />
+<img width="563" alt="image" src="https://github.com/user-attachments/assets/3d574547-0587-4146-ac95-8f1f52771813" />
 
 Firebase vs Supabase 비용 비교:
 
