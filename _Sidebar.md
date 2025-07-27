@@ -32,4 +32,4 @@
 - [6월3주차](/sunbang123/capstone_project/wiki/6월3주차)
 - [6월4주차](/sunbang123/capstone_project/wiki/6월4주차)
 
-##### [Rulebook](https://github.com/kimhaneu1/capstone_project/wiki/Rulebook) 🎮
+##### [Rulebook](https://github.com/sunbang123/capstone_project/wiki/Rulebook) 🎮
