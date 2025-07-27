@@ -27,5 +27,10 @@
 - [5월2주차](/sunbang123/capstone_project/wiki/5월2주차)
 - [5월3주차](/sunbang123/capstone_project/wiki/5월3주차)
 - [5월4주차](/sunbang123/capstone_project/wiki/5월4주차)
+- [6월1주차](/sunbang123/capstone_project/wiki/5월4주차)
+- [5월4주차](/sunbang123/capstone_project/wiki/5월4주차)
+- [5월4주차](/sunbang123/capstone_project/wiki/5월4주차)
+- [5월4주차](/sunbang123/capstone_project/wiki/5월4주차)
+- [5월4주차](/sunbang123/capstone_project/wiki/5월4주차)
 
 ##### [Rulebook](https://github.com/kimhaneu1/capstone_project/wiki/Rulebook) 🎮
