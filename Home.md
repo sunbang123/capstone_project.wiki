@@ -4,10 +4,10 @@
 
 > Rulebook Preview 이미지
 
-<img src="https://github.com/user-attachments/assets/44f65338-9256-4869-b59b-49b78ba0f82b" width="300px">
-<img src="https://github.com/user-attachments/assets/8ab0c64a-4121-413b-80cf-192461bfe662" width="300px">
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/276b8d05-9fcb-45bf-843d-2b740874813f" />
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/16ea1404-bbef-4843-830b-7c07eab570f4" />
 
-> <h4><a href="https://github.com/kimhaneu1/capstone_project/wiki/Rulebook">상세한 규칙 보러가기</a></h4>
+> <h4><a href="https://github.com/sunbang123/capstone_project/wiki/Rulebook">상세한 규칙 보러가기</a></h4>
 
 * * *
 
@@ -22,13 +22,13 @@
 
 ## Project Overview
 
-<img width="800" alt="image" src="https://github.com/user-attachments/assets/06855903-9246-41ef-8f36-0c119ab53b73" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/43b31456-30d8-4899-8692-8be973db17d4" />
 
 ## Project Document
 
-목표: [Rulebook](https://github.com/kimhaneu1/capstone_project/wiki/Rulebook)
+목표: [Rulebook](https://github.com/sunbang123/capstone_project/wiki/Rulebook)
 
-[뭔가 이상한 오목 UI 구성기획서.pptx](https://github.com/kimhaneu1/CapstoneProject/raw/refs/heads/kimhaneu1-add-docs/docs/%EB%AD%94%EA%B0%80%20%EC%9D%B4%EC%83%81%ED%95%9C%20%EC%98%A4%EB%AA%A9%20UI%20%EA%B5%AC%EC%84%B1%EA%B8%B0%ED%9A%8D%EC%84%9C.pptx)
+[뭔가 이상한 오목 UI 구성기획서.pptx](https://github.com/user-attachments/files/21451397/UI.pptx)
 
 ## Tech Stack
 
