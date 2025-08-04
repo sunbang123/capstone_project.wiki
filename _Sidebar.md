@@ -22,6 +22,9 @@
 
 ##### [Rulebook](https://github.com/sunbang123/capstone_project/wiki/Rulebook) 🎮
 
+- [8월1주차](/sunbang123/capstone_project/wiki/8월1주차)
+
+
 * * *
 
 ### [To‐Do List](https://github.com/sunbang123/capstone_project/wiki/To%E2%80%90Do-List) 📝 
