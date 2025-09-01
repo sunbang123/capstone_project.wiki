@@ -27,6 +27,7 @@
 - [8월3주차](/sunbang123/capstone_project/wiki/8월3주차)
 - [8월4주차](/sunbang123/capstone_project/wiki/8월4주차)
 - [8월5주차](/sunbang123/capstone_project/wiki/8월5주차)
+- [9월1주차](/sunbang123/capstone_project/wiki/9월1주차)
 
 * * *
 
