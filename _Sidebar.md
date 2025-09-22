@@ -30,6 +30,7 @@
 - [9월1주차](/sunbang123/capstone_project/wiki/9월1주차)
 - [9월2주차](/sunbang123/capstone_project/wiki/9월2주차)
 - [9월3주차](/sunbang123/capstone_project/wiki/9월3주차)
+- [9월4주차](/sunbang123/capstone_project/wiki/9월4주차)
 
 * * *
 
