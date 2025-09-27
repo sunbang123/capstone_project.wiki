@@ -21,6 +21,20 @@
 
 ##### [Rulebook](https://github.com/sunbang123/capstone_project/wiki/Rulebook) 🎮
 
+- [6월4주차](/sunbang123/capstone_project/wiki/6월4주차)
+
+##### [Rulebook](https://github.com/sunbang123/capstone_project/wiki/Rulebook) 🎮
+
+- [8월1주차](/sunbang123/capstone_project/wiki/8월1주차)
+- [8월2주차](/sunbang123/capstone_project/wiki/8월2주차)
+- [8월3주차](/sunbang123/capstone_project/wiki/8월3주차)
+- [8월4주차](/sunbang123/capstone_project/wiki/8월4주차)
+- [8월5주차](/sunbang123/capstone_project/wiki/8월5주차)
+- [9월1주차](/sunbang123/capstone_project/wiki/9월1주차)
+- [9월2주차](/sunbang123/capstone_project/wiki/9월2주차)
+- [9월3주차](/sunbang123/capstone_project/wiki/9월3주차)
+- [9월4주차](/sunbang123/capstone_project/wiki/9월4주차)
+
 * * *
 
 ### [To‐Do List](https://github.com/sunbang123/capstone_project/wiki/To%E2%80%90Do-List) 📝 
