@@ -23,6 +23,8 @@
 
 - [6월4주차](/sunbang123/capstone_project/wiki/6월4주차)
 
+* * *
+
 - [8월1주차](/sunbang123/capstone_project/wiki/8월1주차)
 - [8월2주차](/sunbang123/capstone_project/wiki/8월2주차)
 - [8월3주차](/sunbang123/capstone_project/wiki/8월3주차)
